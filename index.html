@@ -1,0 +1,104 @@
+<!doctype HTML>
+
+<head>
+    <title>Teste Javascript</title>
+    <script src="scripts.js" defer></script>
+    <link rel="stylesheet" href="estilo.css">
+
+</head>
+
+<body>
+    <header>
+        <h1>Critique</h1>
+        <h3>Críticas a cinema, filmes, séries, jogos, e cultura pop no geral</h3>
+        <nav>
+            <button onclick="BemVindo()">Introdução</button>
+            <a href="#">Contato</a>
+            <img id="logo" src="imagens/dark.png" rel="dark mode" width="20px" height="20
+            px">
+        </nav>
+
+    </header>
+    <nav id="menu">
+        <a href="#">Início</a>
+        <a href="#">Filmes</a>
+        <a href="#">Séries</a>
+        <a href="#">Quadrinhos</a>
+        <a href="#">Animes</a>
+        <a href="#">Jogos</a>
+        <a href="#">Literatura</a>
+        <a href="cadastro.html">Fazer Cadastro</a>
+    </nav>
+    <main>
+        <session>
+            <h1 id="artigoTitulo">CRÍTICA || Jujutsu Kaisen</h1>
+            <h2 id="artigoSubtitulo">Mangá criado por Gege Akutami marcou a nova geração de fãs</h2>
+            <h3 class="autor">Jeffrey Trump da Silva</h3>
+
+            <p>
+                Jujutsu Kaisen se destaca como uma das séries de anime mais impactantes dos últimos anos, combinando
+                ação intensa, personagens carismáticos e uma mitologia de maldições incrivelmente bem construída. A
+                animação, especialmente nas cenas de combate, é fluida e detalhada, algo que o estúdio MAPPA executa com
+                maestria. Cada luta é visualmente impressionante, conseguindo transmitir a sensação de velocidade e
+                poder sem se perder em exageros confusos.<br>
+
+                O protagonista, Yuji Itadori, oferece um equilíbrio perfeito entre humanidade e força sobrenatural. Seu
+                desenvolvimento inicial é bastante rápido, mas convincente, já que a história consegue explorar não
+                apenas sua habilidade física, mas também sua moralidade e empatia pelos outros. Ao redor dele, a
+                dinâmica com colegas como Megumi Fushiguro e Nobara Kugisaki adiciona camadas de personalidade e humor,
+                evitando que o enredo fique excessivamente sombrio.<br><br>
+
+                O mundo das maldições é fascinante. A série introduz conceitos complexos, como técnicas amaldiçoadas,
+                domínio de expansão e contratos de maldição, sem sobrecarregar o espectador. Os antagonistas também
+                recebem atenção suficiente, com histórias de fundo que reforçam a ideia de que ninguém nasce vilão;
+                muitas vezes, as circunstâncias os moldam. Isso cria uma narrativa mais profunda do que muitos shonens
+                tradicionais, onde o bem e o mal são frequentemente binários.<br><br>
+
+                A trilha sonora complementa perfeitamente as cenas, alternando entre momentos de tensão e pausas
+                emocionais. O tema de abertura e encerramento consegue captar a energia da série, tornando-se memorável
+                para os fãs. Além disso, a edição de som durante as batalhas intensifica cada golpe e técnica, tornando
+                a experiência muito mais imersiva.<br><br>
+
+                No entanto, apesar das qualidades, Jujutsu Kaisen não é isento de falhas. Alguns arcos apresentam um
+                ritmo um pouco acelerado, fazendo com que certos eventos emocionais não tenham o impacto completo que
+                poderiam ter. Além disso, o anime às vezes depende de clichês de shonen, como os vilões revelando suas
+                intenções de forma prolongada ou lutas com power-ups repentinos, o que pode soar previsível para
+                espectadores veteranos.<br><br>
+
+                <img id="gojo" src="imagens/so-why-does-such-an-iconic-line-have-two-different-v0-f8zfagnm3edc1.jpeg"
+                    rel="idwin" width="300px" ; height="330px" ;>
+                <br><br>
+
+                Ainda assim, a série se mantém como uma experiência empolgante e visualmente espetacular. A combinação
+                de ação, drama e humor, aliada a personagens cativantes, torna Jujutsu Kaisen uma obra que consegue
+                equilibrar entretenimento e profundidade narrativa de maneira rara no gênero shonen moderno. É um anime
+                que se destaca tanto para novos espectadores quanto para fãs de longa data do estilo.<br><br>
+            </p>
+            <button class="Spoiler-botao" onclick="HabilitarSpoilers()">Mostrar Spoilers</button>
+            <p id="spoiler" class="spoilers">
+                Momentos como a morte de Junpei Yoshino, manipulada por Mahito, mostram a brutalidade do universo da
+                série e têm impacto duradouro no desenvolvimento de Yuji. O despertar do poder de Sukuna dentro de Yuji
+                cria dilemas éticos profundos, tornando o protagonista vulnerável e humano. Arcos como o Festival de
+                Kyoto mostram alianças e rivalidades entre estudantes, culminando em confrontos que redefinem a relação
+                entre heróis e vilões.<br><br>
+            </p>
+
+            <P id="nota">nota do autor: 2/10</P>
+            <div style="margin-left:20px">
+                <button onclick="mudarTexto('nota')">Clique Aqui se você acha Jujutsu Kaisen uma obra prima</button>
+            </div>
+    </main>
+    <br><br>
+    <div style="margin-left:20px">
+        <button onclick="Detalhes()">Clique para saber mais sobre o autor do artigo</button>
+    </div>
+    <br><br>
+    <div style="margin-left:20px">
+        <p>
+            Brincadeiras:<br><br>
+            <button id="clique">Clique Aqui!</button>
+
+        <p>Você clicou <span id="contador">0</span> vezes.</p>
+        </p>
+    </div>
+</body>

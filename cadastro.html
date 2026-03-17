@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário de Cadastro</title>
+</head>
+
+<body>
+    <h1>Cadastro de Usuário</h1>
+    <form>
+        <fieldset>
+            <legend>Dados Pessoais</legend>
+
+            <label for="nome">Nome Completo:</label><br>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome"><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="Digite seu email"><br><br>
+
+            <label for="telefone">Telefone:</label><br>
+            <input for="tel" id="telefone" name="telefone" required><br><br>
+
+            <label for="senha">Senha:</label><br>
+            <input type="password" id="senha" name="senha" placeholder="Digite sua senha"><br><br>
+
+            <label for="data_nascimento">Data de Nascimento:</label><br>
+            <input type="date" id="data_nascimento" name="data_nascimento">
+
+            <from enctype="multipart/form-data">
+                <p>Envie sua foto de perfil:</p>
+
+                <input type="file" name="foto" accept="image/*"><br><br>
+            </from>
+        </fieldset>
+
+        <fieldset>
+            <legend>Gênero</legend>
+
+            <input type="radio" id="maculino" name="genero" value="masculino">
+            <label for="masculino">Masculino</label><br>
+
+            <input type="radio" id="feminino" name="genero" value="feminino">
+            <label for="feminino">Feminino</label><br>
+
+            <input type="radio" id="prefiro_naoInformar" name="genero" value="prefiro_naoInformar">
+            <label for="prefiro_naoInformar">Prefiro não informar</label><br>
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Informações Acadêmicas</legend>
+
+            <label for="estado">Estado:</label><br>
+            <select id="estado" name="estado">
+                <option value="">Selecione</option>
+                <option value="rs">Rio de Janeiro</option>
+                <option value="sp">São Paulo</option>
+                <option value="mg">Minas Gerais</option>
+                <option value="ca">Ceará</option>
+                <option value="ba">Bahia</option>
+                <option value="es">Espírito Santo</option>
+            </select>
+
+            <br> <br>
+
+        </fieldset>
+
+
+
+        <fieldset>
+
+            <legend>Áreas de Conhecimento</legend>
+
+            <input type="checkbox" id="programacao" name="interesses" value="programacao">
+            <label for="programacao">Programação</label><br>
+
+            <input type="checkbox" id="design" name="interesses" value="design">
+            <label for="design">Design</label><br>
+
+            <input type="checkbox" id="redes" name="interesses" value="redes">
+            <label for="redes">Redes</label><br>
+
+            <input type="checkbox" id="banco_de_dados" name="interesses" value="banco_de_dados">
+            <label for="banco_de_dados">Banco de Dados</label><br>
+
+            <input type="checkbox" id="inteligência_artificial" name="interesses" value="inteligência_artificial">
+            <label for="inteligência_artificial">Inteligência Artificial</label><br>
+
+        </fieldset>
+
+        <fieldset>
+
+            <legend>Mande sua mensagem</legend>
+
+            <label for="mensagem"></label><br>
+            <textarea id="mensagem" name="mensagem" placeholder="Mensagem" rows="8" cols="50"></textarea>
+
+            <br><br>
+
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpar Formulário</button>
+
+            <br><br>
+
+            <input type="checkbox" name="termos" required>
+            Declaro que li e aceito os termos.
+
+        </fieldset>
+        <br>
+        </fieldset>
+    </form>
+</body>
+
+</html>
